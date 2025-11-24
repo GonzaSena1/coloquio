@@ -1,0 +1,203 @@
+*{
+	box-sizing: border-box;
+}
+
+html{
+	scroll-behavior: smooth;
+
+}
+
+h1{ 
+	font-size:3.6em;
+ }
+h2{
+	font-size: 2.5em;
+}
+h3{
+	font-size: 2.8em;
+}
+p{
+	font-size: 1.1em;
+}
+ul{
+	list-style: none;
+}
+
+.color-letra{
+	color: #0b3f27;
+}
+
+
+body{
+	margin: 0;
+	font-family: sans-serif;
+
+}
+
+
+button{
+	font-size: 2em;
+	font-weight: bold;
+	padding: 10px 15px;
+	border-radius: 10px;
+	border: 1px solid rgba(131, 120, 120, 0.5);
+	background: rgb(5, 75, 5);
+	color: rgb(194, 190, 190);
+	box-shadow: 2px 2px rgba(131, 120, 120, 0.5);
+
+}
+
+button:hover{
+	background: #0e9c2dce;
+	border: 1px solid rgb(2, 56, 31);
+    color: black;
+	transition: .4s;
+
+}
+
+header .logo{
+	margin: 0;
+	padding: 15px 30px;
+	font-size: 1.5em;
+	font-weight: bold;
+	color: #0e9c2d;
+
+}
+
+header .container{
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+    justify-content: space-between;
+}
+
+header nav{
+	display: flex;
+	flex-direction: row;
+	text-align: center;
+	padding-bottom: 25px;
+    padding-right: 30px;
+
+}
+
+header a {
+	padding: 3px 40px;
+	text-decoration: none;
+	color: black;
+	font-weight: bold;
+}
+
+header a:hover{
+	color:#0e9c2d;
+	transition: .3s;
+} 
+
+#hero{
+    display: flex;
+	text-align: center;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	height: 90vh;
+	background-image:linear-gradient(0deg,rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.2)),
+    url("https://www.accesscreative.ac.uk/wp-content/uploads/2024/05/Stage-at-music-festival-1-1024x575.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center center;
+
+
+}
+
+#info{
+  display: flex;
+  justify-content: space-around;
+  align-items:center; 
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;
+ background-image:linear-gradient(0deg,rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.5)),
+    url("https://s3.ppllstatics.com/lagacetadesalamanca/www/multimedia/2022/10/21/a20220803t172902-m-10-83-10-43-yk-86-61-49-f_1-4092788_20221021084829--1200x800.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+
+
+section .texto{
+
+    padding: 100px 0px;
+	padding-left: 30px;
+	width: 50%;
+
+}
+.texto h2{
+	color: beige;
+	font-size: 60px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.texto p {
+	color: beige;
+	font-size: 30px;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+#socio {
+	background-color:#251E1E ;
+	color: white;
+	text-align: center;
+}
+
+#socio .container{
+	padding: 100px 0px;
+}
+
+#socio h2{
+	margin-top: 0;
+}
+
+#socio p {
+	display: none;
+}
+
+
+#socio .tres{
+
+	display: flex;
+
+	justify-content: center;
+  
+}
+
+#socio .carta{
+	padding: 50px 0px;
+	margin: 29px;
+	border-radius: 15px;
+
+}
+
+.carta:first-child {
+
+    background-image: linear-gradient(0deg,rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.2)),
+    url("c:\Users\Noxi-PC\Downloads\a0-poster-mockup.png") ;
+    background-size: cover;
+  
+
+}
+
+.carta:nth-child(2){
+
+	background-image:linear-gradient(0deg,rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.2)),
+	 url("hanging-t-shirt-mockup.jpg");
+	 background-size: cover;
+    
+}
+
+.carta:last-child{
+	background-image: linear-gradient(0deg,rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.2)),
+	url("c:\Users\Noxi-PC\Downloads\half-closed-cd-case-mockup (1) (1).png");
+	background-size: cover;
+	background-position: center center;
+
+}
